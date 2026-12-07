@@ -19,6 +19,7 @@ Full write-up with pricing details and FAQ: **[Best Crunchbase Alternatives & Co
 | Source | What you get | Limits |
 |---|---|---|
 | [SEC EDGAR Form D](https://www.sec.gov/edgar/search/) | Official US filings: amount raised, executives, filing date. Companies file within 15 days of the first sale. | US only, raw data, no industry search, no contact details |
+| [StreetZero](https://streetzero.com) | Startup and private-company raises from SEC Form D, Reg CF and Reg A filings plus funding news, each linked to its source filing; browse by topic, round, US state, sector and investor; new VC/PE fund filings | US-focused; free plan covers browsing and 3 full deal profiles/month; paid plans from $29/mo ([pricing](https://streetzero.com/#pricing)); no contact details |
 | [Crunchbase free account](https://www.crunchbase.com) | Company profiles and recent rounds | Limited searches, no exports |
 | [Dealroom](https://dealroom.co) | Free public company and ecosystem profiles | Strongest in Europe; filters need a paid plan |
 | [Y Combinator directory](https://www.ycombinator.com/companies) | Every YC company with batch, industry and status | YC companies only |
