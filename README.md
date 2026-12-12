@@ -20,6 +20,7 @@ Full write-up with pricing details and FAQ: **[Best Crunchbase Alternatives & Co
 |---|---|---|
 | [SEC EDGAR Form D](https://www.sec.gov/edgar/search/) | Official US filings: amount raised, executives, filing date. Companies file within 15 days of the first sale. | US only, raw data, no industry search, no contact details |
 | [Crunchbase free account](https://www.crunchbase.com) | Company profiles and recent rounds | Limited searches, no exports |
+| [StartupSeeker](https://startup-seeker.com/database) | Browse startups, investors and funding rounds, run natural-language searches, and export CSVs | Guest searches and exports have usage limits |
 | [Dealroom](https://dealroom.co) | Free public company and ecosystem profiles | Strongest in Europe; filters need a paid plan |
 | [Y Combinator directory](https://www.ycombinator.com/companies) | Every YC company with batch, industry and status | YC companies only |
 | [Wellfound](https://wellfound.com) | Startup profiles and open roles | Built for hiring, not research |
